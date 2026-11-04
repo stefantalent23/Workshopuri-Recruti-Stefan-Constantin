@@ -1,11 +1,11 @@
  package org.firstinspires.ftc.teamcode.Constantin_Stefan;
 
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
-import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
+import com.qualcomm.robotcore.hardware.HardwareMap;
 
-@TeleOp
+ @TeleOp
 public class MainTeleOp extends LinearOpMode {
     private DcMotor FrontLeftMotor; // motoru de pe fata stanga
     private DcMotor FrontRightMotor; // motoru de pe fata dreapta
@@ -38,7 +38,9 @@ public class MainTeleOp extends LinearOpMode {
 
     }
 
-    public void loop(){
+     @Override
+     public void runOpMode() throws InterruptedException {
 
-    }
+     }
+
 }
