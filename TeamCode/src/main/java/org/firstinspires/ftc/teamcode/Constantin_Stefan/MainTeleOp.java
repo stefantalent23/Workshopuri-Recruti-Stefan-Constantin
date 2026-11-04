@@ -44,3 +44,4 @@ public class MainTeleOp extends LinearOpMode {
      }
 
 }
+// e prost rau de tot codu asta smr eu cred ca am gesit mult
