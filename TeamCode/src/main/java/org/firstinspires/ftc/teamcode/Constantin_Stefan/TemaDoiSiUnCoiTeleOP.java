@@ -1,4 +1,5 @@
-package org.firstinspires.ftc.teamcode.Constantin_Stefan;
+/*
+        package org.firstinspires.ftc.teamcode.Constantin_Stefan;
 
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
@@ -29,7 +30,6 @@ public class TemaDoiSiUnCoiTeleOP extends OpMode {
                 servo.setPosition(0.0);
             }
             if (gamepad1.dpad_up) {
-                flywheel.setPower(1.0);
                 flywheel.setVelocity(1500);
             } else if (gamepad1.dpad_down) {
                 flywheel.setVelocity(0);
@@ -47,3 +47,5 @@ public class TemaDoiSiUnCoiTeleOP extends OpMode {
 
     }
 }
+
+ */
