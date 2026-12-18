@@ -41,15 +41,15 @@ NormalizedColorSensor sensor;
         telemetry.addData("alpha", alpha);
         telemetry.addData("culoarea detectata", DetectedColor);
         telemetry.update();
-        if(normred>normblue && normred>normgreen){
+        if(alpha>0.7 && normred>0.4){
             DetectedColor = ColorType.red;
             Motor.setPower(-0.5);
         }
-        else if(normblue>normred && normblue>normgreen){
+        else if(alpha>0.7 && normblue>0.4){
             DetectedColor = ColorType.blue;
             Motor.setPower(1);
         }
-        else if(normgreen>normred && normgreen>normblue){
+        else if(alpha>0.7 && normgreen>0.4){
             DetectedColor = ColorType.green;
             Motor.setPower(0.5);
         }
@@ -57,18 +57,7 @@ NormalizedColorSensor sensor;
             DetectedColor = ColorType.unknown;
             Motor.setPower(0);
         }
-        if(alpha>0.7 && normred>0.4){
-            telemetry.addData("culoarea detectata", "rosu");
-        }
-        else if(alpha>0.7 && normblue>0.4){
-            telemetry.addData("culoarea detectata", "albastru");
-        }
-        else if(alpha>0.7 && normgreen>0.4){
-            telemetry.addData("culoarea detectata", "verde");
-        }
-        else{
-            telemetry.addData("culoarea detectata", "nu stiu");
-        }
+
 
 
     }
